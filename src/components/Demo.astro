@@ -8,7 +8,7 @@ const { t } = Astro.props;
 let version = 'v0.1';
 if (import.meta.env.PROD) {
   try {
-    const res = await fetch('https://api.github.com/repos/abeggled/openbridgeserver/releases/latest', {
+    const res = await fetch('https://api.github.com/repos/open-bridge-project/openbridgeserver/releases/latest', {
       signal: AbortSignal.timeout(3000),
       headers: { 'Accept': 'application/vnd.github+json' },
     });
