@@ -13,7 +13,7 @@ const { t, lang } = Astro.props;
 let version = 'v0.1';
 if (import.meta.env.PROD) {
   try {
-    const res = await fetch('https://api.github.com/repos/abeggled/openbridgeserver/releases/latest', {
+    const res = await fetch('https://api.github.com/repos/open-bridge-project/openbridgeserver/releases/latest', {
       signal: AbortSignal.timeout(3000),
       headers: { 'Accept': 'application/vnd.github+json' },
     });
@@ -85,7 +85,7 @@ const badge = `${t.hero.badge_prefix} ${version}`;
         {t.hero.cta_start}
       </a>
       <a
-        href="https://github.com/abeggled/openbridgeserver"
+        href="https://github.com/open-bridge-project/openbridgeserver"
         target="_blank"
         rel="noopener noreferrer"
         class="flex items-center gap-2 rounded-lg border border-bridge-900/60 bg-transparent px-6 py-3 font-mono text-sm font-medium text-[var(--c-text-2)] transition hover:border-bridge-700 hover:text-bridge-300"

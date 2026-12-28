@@ -1,7 +1,7 @@
 # Telemetrie-Endpoint
 
 Empfängt die opt-in Nutzungsstatistik von open bridge server
-([openbridgeserver#1235](https://github.com/abeggled/openbridgeserver/issues/1235)) unter
+([openbridgeserver#1235](https://github.com/open-bridge-project/openbridgeserver/issues/1235)) unter
 `https://telemetry.open-bridge.io`.
 
 | Endpoint | Verhalten |
@@ -47,7 +47,7 @@ veröffentlicht.
 3. `Caddyfile` übernehmen und Caddy neu laden. Danach prüfen:
    `curl https://telemetry.open-bridge.io/healthz`
 4. `openbridgeserver-ops` mit einem Deploy Key mit Schreibrecht für dieses Repo klonen.
-   Sobald [Ops-PR #2](https://github.com/abeggled/openbridgeserver-ops/pull/2) enthalten ist,
+   Sobald [Ops-PR #2](https://github.com/open-bridge-project/openbridgeserver-ops/pull/2) enthalten ist,
    den täglichen Lauf einrichten:
 
    ```cron

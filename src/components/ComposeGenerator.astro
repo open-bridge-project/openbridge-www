@@ -299,7 +299,7 @@ function genCompose(c: GenConfig): string {
 
   const obs = `  # ── open bridge server ────────────────────────────────────────────────────
   obs:
-    image: ghcr.io/abeggled/openbridgeserver:latest
+    image: ghcr.io/open-bridge-project/openbridgeserver:latest
     restart: unless-stopped
     container_name: obs_obs
     pid: "service:obs_mqtt"
